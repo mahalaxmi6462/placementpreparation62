@@ -1,2 +1,7 @@
-# placementpreparation62
-c programming ,coding problems and placement preparation practices
+#include <stdio.h>
+
+int main()
+{
+    printf("Hello World");
+    return 0;
+}
